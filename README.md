@@ -1,160 +1,45 @@
-<table>
-<tr>
-<td width="75%">
-
 # Junaid Ameer Khan
 
-### AI Engineer | Backend Developer
+**Backend & AI Automation Engineer** in Lahore, Pakistan
 
-Computer Science student with 1.5+ years of hands-on experience in Full Stack Development, Backend Engineering, and AI-powered applications. Experienced in building scalable software solutions through academic, freelance, internship, and client-based projects.
+I build RAG assistants, LLM features, REST APIs and automation that connect AI to real business systems. I work as a Junior Full-Stack Developer at Axis Cyber Technologies.
 
-* Full Stack Development (MERN Stack)
-* Backend Engineering & REST APIs
-* AI & Computer Vision Applications
-* Software Engineering & System Design
+[Portfolio](https://junaidportfolio-black.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/junaidameerkhan/) | [Email](mailto:junaidameerkhan555@gmail.com)
 
-</td>
+## Tech stack
 
-<td width="25%" align="right">
+| Area | Tools |
+|---|---|
+| Languages | JavaScript, TypeScript, Python, SQL |
+| AI | RAG, LLMs, embeddings, pgvector, OpenAI API, Claude API |
+| Backend | Node.js, Express.js, FastAPI, REST APIs, JWT, role-based access control |
+| Frontend | React.js, Next.js, Tailwind CSS |
+| Databases | PostgreSQL, MySQL, Firebase |
+| Cloud and testing | AWS, Docker, GitHub Actions, Playwright, k6, Postman |
 
-<img src="./Cat.gif" width="140" alt="Cat Animation"/>
+## AI projects
 
-</td>
-</tr>
-</table>
+- **[AI Copilot for SuiteCRM](https://junaidportfolio-black.vercel.app/project/ai-copilot)**: finds and updates CRM records by chat, with user approval before every change. [Code](https://github.com/JunaidKhanNiazii/AI_COPILOT)
+- **[FitZone](https://junaidportfolio-black.vercel.app/project/fitzone)**: a gym camera system that recognizes members and counts their reps.
+- **[FitGuide AI](https://junaidportfolio-black.vercel.app/project/fitguide-ai)**: a gym assistant that searches exercise data before it answers.
+- **[Anmol Lamhe](https://junaidportfolio-black.vercel.app/project/anmol-lamhe)**: wedding guests take one selfie and AI finds their photos.
 
----
+## Web projects
 
-## About Me
+- **[AICON](https://junaidportfolio-black.vercel.app/project/aicon)**: connects universities with industry for projects, jobs and research.
+- **[GB One Apparel](https://junaidportfolio-black.vercel.app/project/gb-one-apparel)**: a full-stack online clothing store.
 
-* BS Computer Science student at Namal University (2022 – 2026)
-* 1.5+ years of hands-on development experience
-* Strong interest in Software Engineering, Backend Systems, and AI-powered applications
-* Experience delivering solutions through academic, freelance, internship, and client-based projects
-* Passionate about building impactful software and solving real-world problems
-
----
-
-## Technical Skills
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square\&logo=firebase\&logoColor=black)
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-
----
-
-## Featured Projects
-
-### FitZone — Vision-Based Gym Monitoring & Assistance
-
-* Developed an AI-powered gym monitoring system.
-* Achieved 85% face recognition accuracy at 18+ FPS.
-* Automated attendance, exercise tracking, and posture analysis.
-
-### OTT Reseller Platform
-
-* Built an OTT subscription platform supporting 500+ users.
-* Integrated authentication, payments, and role-based administration.
-* Optimized performance and user management workflows.
-
-### GBone Apparel — Full E-Commerce Platform
-
-* Developed a full-stack fashion e-commerce platform.
-* Implemented authentication, payments, and admin management.
-* Built scalable product and order management features.
-
-### AICON — Academia Industry Collaboration Network
-
-* Developed a multi-role collaboration platform.
-* Supported University, Industry, and Super Admin roles.
-* Implemented secure access control and data management.
-
----
+[See all projects](https://junaidportfolio-black.vercel.app/#projects)
 
 ## Experience
 
-### Web Developer Intern | T4Tutorials
+- **Junior Full-Stack Developer**, Axis Cyber Technologies (Oct 2026 to present)
+- **AI Engineer Intern**, Solutions Wave (Jul 2026 to Sep 2026)
+- **AI & Backend Developer Trainee**, Circular Byte (Jul 2025 to Sep 2025)
+- **Full Stack Developer Intern**, T4Tutorials (Mar 2024 to Sep 2024)
 
-**March 2024 – September 2024**
+## Education and awards
 
-* Developed responsive websites and web applications.
-* Improved performance, usability, and user experience.
-* Collaborated on debugging, maintenance, and feature enhancements.
-
----
-
-## Achievements
-
-* 2nd Position — VSpark 2025 Web Development Competition
-* 5th Position — Namal Codex Programming Competition
-
----
-
-## Certifications
-
-* AI & Backend Development Training — Circular Byte Pvt. Ltd.
-* Web Development Bootcamp — Angela Yu (Udemy)
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JunaidKhanNiazii&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JunaidKhanNiazii&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JunaidKhanNiazii&theme=github-dark-blue&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JunaidKhanNiazii&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
----
-
-## Connect With Me
-
-<p align="left">
-  <a href="mailto:junaidameerkhan555@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/junaid-ameer-khan/">LinkedIn</a> •
-  <a href="https://github.com/JunaidKhanNiazii">GitHub</a> •
-  <a href="https://junaidportfolio-black.vercel.app/">Portfolio</a>
-</p>
-
----
-
-<p align="center">
-Software Engineer • Full Stack Developer • Open to Opportunities
-</p>
+- BS Computer Science, Namal University
+- 2nd place, web development, VSpark 2025
+- 5th place, Namal Codex programming competition
